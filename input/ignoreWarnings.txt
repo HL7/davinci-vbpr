@@ -4,9 +4,6 @@
 ERROR: MeasureReport/quality-measurereport01: MeasureReport.group[0].stratifier[0]: Group should have a code that matches the group stratifier definition in the measure
 ERROR: MeasureReport/quality-measurereport02: MeasureReport.group[0].stratifier[0]: Group should have a code that matches the group stratifier definition in the measure
 
-# This appears to be a known error when deriving from CRMI Shareable Measure profile: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/ShareableMeasure.20QA.20error/with/538123816
-ERROR: Measure.extension: The reference http://hl7.org/fhir/ValueSet/version-algorithm could not be resolved
-
 # WARNING: The code has an extensible binding to Performance Metric value set. This particular example intentionally used some locally defined performance metrics to demonstrate how to report on metrics that are not defined in the Performance Metric code system. 
 WARNING: MeasureReport/vbp-measurereport104: MeasureReport.group[1].code.coding[0].system: A definition for CodeSystem 'http://my-local-organization/CodeSystem/vbp-performance-metric' could not be found, so the code cannot be validated
 WARNING: MeasureReport/vbp-measurereport104: MeasureReport.group[3].code.coding[0]: A definition for CodeSystem 'http://my-local-organization/CodeSystem/vbp-performance-metric' could not be found, so the code cannot be validated
@@ -59,17 +56,11 @@ INFORMATION: CodeSystem/vbp-incentive: CodeSystem: Most code systems defined in 
 INFORMATION: CodeSystem/vbp-measure-population: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 INFORMATION: CodeSystem/vbp-performance-metric: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
 
-# This STU1.1 update is to support USCore 6.1.0. It depends on DEQM 5.0.0, which is based on USCore 6.1.0. 
-WARNING: ImplementationGuide/hl7.fhir.us.davinci-vbpr: ImplementationGuide.dependsOn[0]: The ImplementationGuide uses package hl7.fhir.us.core#6.1.0 released on 2023-06-30, but the most recent appropriate version is 8.0.0. This reference is getting old and the more recent version should be considered
-
 # Pinned the version 5.2.0 extension pack. These extensions are inherited from the CRMI IG STU 1.0.0, which is version 5.2.0. This profile is derived from the CRMI Shareable Measure profile.
 INFORMATION: StructureDefinition.snapshot.element[8].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/cqf-knowledgeCapability to 5.2.0 from choices of 1.0.0 (hl7.fhir.uv.extensions.r4#1.0.0), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
 INFORMATION: StructureDefinition.snapshot.element[9].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/cqf-artifactComment to 5.2.0 from choices of 1.0.0 (hl7.fhir.uv.extensions.r4#1.0.0), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
 INFORMATION: StructureDefinition.snapshot.element[10].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm to 5.2.0 from choices of 1.0.0 (hl7.fhir.uv.extensions.r4#1.0.0), 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
 INFORMATION: StructureDefinition.snapshot.element[11].type[0].profile[0]: Pinned the version of http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy to 5.2.0 from choices of 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
-
-# This extension is inherited from the CRMI IG STU 1.0.0. This profile is derived from the CRMI Shareable Measure profile. 
-INFORMATION: StructureDefinition/vbp-measure: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.2.0 is deprecated
 
 # Pinned the version 5.2.0 extension pack. 
 INFORMATION: StructureDefinition.snapshot.element[12].binding.valueSet: Pinned the version of http://hl7.org/fhir/ValueSet/measurereport-category to 5.2.0 from choices of 5.1.0 (hl7.fhir.uv.extensions.r4#5.1.0), 5.2.0 (hl7.fhir.uv.extensions.r4#5.2.0)
