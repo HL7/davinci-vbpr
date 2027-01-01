@@ -2,11 +2,11 @@
   "resourceType": "StructureDefinition",
   "id": "vbp-quality-measurereport",
   "url": "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/vbp-quality-measurereport",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "VbpQualityMeasureReport",
   "title": "VBP Quality MeasureReport",
   "status": "active",
-  "description": "VBP quality measure report at the summary level for a population. This profile is derived from the Data Exchange for Quality Measure IG's DEQM Summary MeasureReport.",
+  "description": "VBP quality measure report at the summary level for a population. This profile is derived from the Data Exchange for Quality Measure (DEQM) IG's DEQM Summary MeasureReport (universal realm)",
   "fhirVersion": "4.0.1",
   "mapping": [
     {
@@ -23,7 +23,7 @@
   "kind": "resource",
   "abstract": false,
   "type": "MeasureReport",
-  "baseDefinition": "http://hl7.org/fhir/us/davinci-deqm/StructureDefinition/summary-measurereport-deqm",
+  "baseDefinition": "http://hl7.org/fhir/uv/deqm/StructureDefinition/deqm-summarymeasurereport",
   "derivation": "constraint",
   "differential": {
     "element": [

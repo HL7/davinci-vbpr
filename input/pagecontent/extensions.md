@@ -7,13 +7,10 @@ List of extensions defined in this implementation guide:
 |[Baseline]|
 |[Group Reference]|
 |[Line of Business]|
-|[Organization Subject]|
 |[Paid Through Date]|
 |[Payment Stream]|
 |[Program Model]|
-|[Quality Program]|
 |[Service Period]|
-|[Star Score]|
 |[Weight]|
 {: .grid}
 

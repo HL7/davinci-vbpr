@@ -4,14 +4,14 @@ Usage: #example
 Description: "This is an example Value-Based Performance MeasureReport for the *VBP MeasureReport* profile., which includes examples for payment streams shared savings - gated on quality, care coordination fee, quality incentive payment for the chronic care management incentive program, and quality incentive payment for the annual office visits."
 
 * meta.profile = "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/vbp-performance-measurereport"
-* meta.extension[0].url = "http://hl7.org/fhir/StructureDefinition/instance-name"
-* meta.extension[=].valueString = "VBP MeasureReport Example 101"
-* meta.extension[+].url = "http://hl7.org/fhir/StructureDefinition/instance-description"
-* meta.extension[=].valueMarkdown = "This is an example Value-Based Performance MeasureReport for the *VBP MeasureReport* profile., which includes examples for payment streams shared savings - gated on quality, care coordination fee, quality incentive payment for the chronic care management incentive program, quality incentive payment for the annual office visits, and quality measure performance."
 
-//* extension[0].url = "http://hl7.org/fhir/StructureDefinition/measurereport-category"
 * extension[0].url = $measurereport-category
 * extension[=].valueCodeableConcept = http://hl7.org/fhir/CodeSystem/measurereport-category#vbp
+
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-instance-name"
+* extension[=].valueString = "VBP Quality MeasureReport Example 101"
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-instance-description"
+* extension[=].valueMarkdown = "This is an example Value-Based Performance MeasureReport for the *VBP MeasureReport* profile., which includes examples for payment streams shared savings - gated on quality, care coordination fee, quality incentive payment for the chronic care management incentive program, quality incentive payment for the annual office visits, and quality measure performance."
 
 * status = #complete
 * type = #summary

@@ -3,10 +3,11 @@ InstanceOf: Organization
 Usage: #example
 Description: "This is an example payer"
 * meta.profile = "http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization|6.1.0"
-* meta.extension[0].url = "http://hl7.org/fhir/StructureDefinition/instance-name"
-* meta.extension[=].valueString = "Payer"
-* meta.extension[+].url = "http://hl7.org/fhir/StructureDefinition/instance-description"
-* meta.extension[=].valueMarkdown = "This is an example payer."
+
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-instance-name"
+* extension[=].valueString = "Payer"
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-instance-description"
+* extension[=].valueMarkdown = "This is an example payer."
 
 * active = true
 * type = http://terminology.hl7.org/CodeSystem/organization-type#pay "payer"

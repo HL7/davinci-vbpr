@@ -3,10 +3,6 @@ InstanceOf: Measure
 Usage: #example
 Description: "This is an example measure for the *VBP Measure* profile."
 * meta.profile = "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/vbp-measure"
-* meta.extension[0].url = "http://hl7.org/fhir/StructureDefinition/instance-name"
-* meta.extension[=].valueString = "Payer"
-* meta.extension[+].url = "http://hl7.org/fhir/StructureDefinition/instance-description"
-* meta.extension[=].valueMarkdown = "This is an example measure for the *VBP Measure* profile."
 
 * url = "https://build.fhir.org/ig/HL7/davinci-vbpr/Measure-vbp-measure02"
 * identifier.use = #temp
@@ -22,12 +18,6 @@ Description: "This is an example measure for the *VBP Measure* profile."
 
 * effectivePeriod.start = "2022-10-01"
 * effectivePeriod.end = "2023-09-30"
-//* extension[+].url = "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/payment-stream"
-//* extension[=].valueCodeableConcept = http://hl7.org/fhir/us/davinci-vbpr/CodeSystem/payment-stream#ubip
-//* extension[=].valueCodeableConcept.text = "Utilization incentive payment"
-//* extension[+].url = "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/payment-stream"
-//* extension[=].valueCodeableConcept = http://hl7.org/fhir/us/davinci-vbpr/CodeSystem/payment-stream#p4p
-//* extension[=].valueCodeableConcept.text = "Pay for performance"
 
 * extension[+].url = "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/payment-stream"
 * extension[=].extension[0].url = "type"
@@ -45,7 +35,7 @@ Description: "This is an example measure for the *VBP Measure* profile."
 * relatedArtifact[=].extension[=].valueCodeableConcept = http://hl7.org/fhir/us/davinci-vbpr/CodeSystem/measure-contractual-status#contractual "Contractual"
 * relatedArtifact[=].type = #composed-of
 * relatedArtifact[=].display = "Breast Cancer Screening"
-* relatedArtifact[=].resource = "http://hl7.org/fhir/us/cqfmeasures/Measure/EXM125-FHIR|8.0.000"
+* relatedArtifact[=].resource = "http://hl7.org/fhir/uv/cqm/Measure/EXM125-FHIR|2.0.0"
 
 * relatedArtifact[+].extension.url = "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/weight"
 * relatedArtifact[=].extension.valueDecimal = 3
@@ -53,7 +43,7 @@ Description: "This is an example measure for the *VBP Measure* profile."
 * relatedArtifact[=].extension[=].valueCodeableConcept = http://hl7.org/fhir/us/davinci-vbpr/CodeSystem/measure-contractual-status#contractual
 * relatedArtifact[=].type = #composed-of
 * relatedArtifact[=].display = "Colorectal Cancer Screening"
-* relatedArtifact[=].resource = "http://hl7.org/fhir/us/cqfmeasures/Measure/EXM130-FHIR|8.0.000"
+* relatedArtifact[=].resource = "http://hl7.org/fhir/uv/cqm/Measure/EXM130-FHIR|2.0.0"
 
 * relatedArtifact[+].extension[+].url = "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/contractual-status"
 * relatedArtifact[=].extension[=].valueCodeableConcept = http://hl7.org/fhir/us/davinci-vbpr/CodeSystem/measure-contractual-status#contractual-alternate
@@ -73,4 +63,7 @@ Description: "This is an example measure for the *VBP Measure* profile."
 * relatedArtifact[=].display = "Diabetes: Medical Attention for Nephropathy"
 * relatedArtifact[=].resource = "http://example.org/Measure/measure-diabetes-nephropathy-FHIR|1.0.000"
 
-
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-instance-name"
+* extension[=].valueString = "VBP Measure Example 2"
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-instance-description"
+* extension[=].valueMarkdown = "This is an example measure for the *VBP Measure* profile."

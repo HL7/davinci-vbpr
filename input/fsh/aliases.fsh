@@ -17,8 +17,7 @@ Alias: $vbp-measure-population = http://hl7.org/fhir/us/davinci-vbpr/CodeSystem/
 Alias: $contractual-status = http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/contractual-status
 
 //DEQM
-Alias: $DEQMSummaryMeasureReport = http://hl7.org/fhir/us/davinci-deqm/StructureDefinition/summary-measurereport-deqm
-//Alias: $CriteriaReference = http://hl7.org/fhir/us/davinci-deqm/StructureDefinition/extension-criteriaReference
+Alias: $DEQMSummaryMeasureReport = http://hl7.org/fhir/uv/deqm/StructureDefinition/deqm-summarymeasurereport
 
 //Code System and Value Set
 Alias: $SOP = https://nahdo.org/sopt

@@ -19,7 +19,7 @@ that a VBP Reporting Server could support are defined. VBP Reporting Clients hav
 * fhirVersion = #4.0.1
 * patchFormat = #application/json-patch+json
 //* insert CapabilityCommon
-* implementationGuide[0] = "http://hl7.org/fhir/us/davinci-deqm/ImplementationGuide/hl7.fhir.us.davinci-deqm"
+* implementationGuide[0] = "http://hl7.org/fhir/uv/deqm/ImplementationGuide/hl7.fhir.uv.deqm"
 * implementationGuide[+] = "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi"
 
 //* rest[+]

@@ -3,7 +3,7 @@
 
 There are three profiles specified in this version of the implementation guide:  
 * The [Value-Based Performance MeasureReport](StructureDefinition-vbp-performance-measurereport.html) is the main resource that represents a value-based performance report, which could include data on financial and utilization metrics and quality measures, etc.  
-* The Value-Based Performance MeasureReport `evaluatedResource` references the [VBP Quality MeasureReport](StructureDefinition-vbp-quality-measurereport.html) profile. This profile derives from the Da Vinci Data Exchange for Quality Measure IG's DEQM Summary MeasureReport profile and provides additional capability to support the need for exchanging quality measure data relevant for value-based performance reporting. 
+* The Value-Based Performance MeasureReport `evaluatedResource` references the [VBP Quality MeasureReport](StructureDefinition-vbp-quality-measurereport.html) profile. This profile derives from the DEQM IG's [DEQM Summary MeasureReport profile](https://hl7.org/fhir/uv/deqm/en/StructureDefinition-deqm-summarymeasurereport.html) and provides additional capability to support the need for exchanging quality measure data relevant for value-based performance reporting. 
 * Relevant value-based contract level information is represented using the [Value-Based Performance Measure](StructureDefinition-vbp-measure.html). 
 
 {% include img-portrait.html img="resources.png" caption = "Figure 2-1 Resources Overview" %}
@@ -78,7 +78,7 @@ Value-based performance reports often include data on performance on overall pop
 -	For example, to stratify by regions within an organization only, it will use facility as the stratifier code, then the `stratifier.stratum.value` would be selecting from a list of codes that represent the regions. The exact codes may be specific to a payer or provider organization. 
 - If stratifying by a compound stratifier, such as both facility and cohort (either HMO or PPO), this would be represented using the `stratifier.stratum.component`. 
 
-Many value-based payment models involve quality. The implementation guide reuses the [Data Exchange for Quality Measure (DEQM) Summary MeasureReport] for reports on quality measures. The [VBP MeasureReport] profile created a slice on the `MeasureReport.evaluatedResource` to reference the [VBP Quality MeasureReport] profile, which is derived from the DEQM Summary MeasureReport. The `groupReference` extension allows a VBP MeasureReport to be linked to a specific performance metric by using the `group.id` if needed.
+Many value-based payment models involve quality. The implementation guide reuses the [DEQM Summary MeasureReport](https://hl7.org/fhir/uv/deqm/en/StructureDefinition-deqm-summarymeasurereport.html) for reports on quality measures. The [VBP MeasureReport] profile created a slice on the `MeasureReport.evaluatedResource` to reference the [VBP Quality MeasureReport] profile, which is derived from the DEQM Summary MeasureReport. The `groupReference` extension allows a VBP MeasureReport to be linked to a specific performance metric by using the `group.id` if needed.
 
 <div class="new-content" markdown="1">
 For a value-based performance report, the subject of the report is a reference to the [ATR Group](https://hl7.org/fhir/us/davinci-atr/STU2.1/StructureDefinition-atr-group.html) profile defined in the Da Vinci Member Attribution (ATR) List IG. ATR Group is a Member Attribution List that contain information related to the members who are attributed to a value-based contract.

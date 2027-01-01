@@ -1,30 +1,30 @@
 <Group xmlns="http://hl7.org/fhir">
-   <id value="goodhealth-group"></id>
+   <id value="goodhealth-group"/>
    <meta>
-      <extension url="http://hl7.org/fhir/StructureDefinition/instance-description">
-         <valueMarkdown value="Example Member Attribution List (ATR Group) for ABC Payer and Good Health Clinic Value-Based Contract."/>
-      </extension>   
       <lastUpdated value="2023-01-01T03:04:12.348-04:00"/>
       <profile value="http://hl7.org/fhir/us/davinci-atr/StructureDefinition/atr-group"/>
-   </meta>   
+   </meta>
+   <extension url="http://hl7.org/fhir/StructureDefinition/resource-instance-description">
+      <valueMarkdown value="Example Member Attribution List (ATR Group) for ABC Payer and Good Health Clinic Value-Based Contract."/>
+   </extension>
    <extension url="http://hl7.org/fhir/us/davinci-atr/StructureDefinition/ext-contractValidityPeriod">
       <valuePeriod>
-         <start value="2021-01-01"></start>
-         <end value="2024-12-31"></end>
+         <start value="2021-01-01"/>
+         <end value="2024-12-31"/>
       </valuePeriod>
    </extension>
    <extension url="http://hl7.org/fhir/us/davinci-atr/StructureDefinition/ext-attributionListStatus">
       <valueCode value="final"/>
    </extension>
    <identifier>
-      <system value="urn:oid:2.16.840.1.113883.4.4"></system>
-      <value value="789456231"></value>
+      <system value="urn:oid:2.16.840.1.113883.4.4"/>
+      <value value="789456231"/>
    </identifier>
    <type value="person"/>
    <actual value="true"/>
    <name value="Good Health Clinic ATR Group"/>
    <managingEntity>
-      <reference value="Organization/vbp-provider01"></reference>
-      <display value="Good Health Clinic"></display>
+      <reference value="Organization/vbp-provider01"/>
+      <display value="Good Health Clinic"/>
    </managingEntity>
 </Group>

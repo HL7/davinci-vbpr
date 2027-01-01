@@ -20,14 +20,26 @@ This implementation guide is supported by the Da Vinci initiative which is a pri
 
 This implementation guide is divided into several pages which are listed at the top of each page in the menu bar:
 
-- [IG Home]\: The home page provides the summary, background information, scope, and actors for this implementation guide.
-- FHIR Artifacts: These pages lists FHIR artifacts specified in this implementation guide. 
-    - [Profiles and Extensions]\: This page lists the set of Profiles and Extensions that are defined in this implementation guide.
-    - [Terminology]\: This page lists code systems and value sets defined in this implementation guide.
-    - [Capability Statements]\: This page describes the expected FHIR capabilities of this implementation guide.
-- [Examples]\: This page lists all the examples used in this implementation guide.
-- [Glossary]\: This page lists glossary and acronyms for this implementation guide.
-- [Downloads]\: This page provides links to downloadable artifacts.
+- [IG Home]\: The home page provides the summary, how content is organized, and dependencies of this guide.
+- Background: These pages provide background information to this IG.
+    - [Reading this IG](fhir.html): highlights the key sections of the FHIR core specification that Da Vinci implementers should be familiar with.
+    - [Use Cases](usecase.html): describes the background of value-based performance reporting, why these reports matter, how they relate to HCPLAN payment model categories, and the preconditions, actors, and scope for exchanging them
+    - [Glossary]\: This page lists glossary and acronyms for this guide.    
+- Specification
+    - [Conformance Expectations](conformance.html): lists the conformance expectations of this guide.
+    - [Guidance](guidance.html): describes the guide's three profiles (VBP MeasureReport, VBP Quality MeasureReport, and VBP Measure), the payer-to-provider reporting workflow, and a flexible framework that supports many payment models and performance metrics.
+    - [Privacy, Safety, and Security](security.html): describes the security and privacy requirements of this guide. 
+- FHIR Artifacts: These pages lists FHIR artifacts specified in this guide. 
+    - [Artifacts Summary](artifacts.html)\: provides a list of the FHIR artifacts defined as part of this guide.
+    - [Profiles]\: lists the set of Profiles that are defined in this guide.
+    - [Extensions]\: lists the set of Extensions that are defined in this guide.
+    - [Terminology]\: lists code systems and value sets defined in this guide.
+    - [Search Parameters]\: lists search parameters defined in this guide.
+    - [Capability Statements]\: describes the expected FHIR capabilities of this guide.
+    - [Examples]\: lists all the examples used in this guide.
+- Base Specs: includes links to the FHIR core specification as well as the dependency implementation guides.
+- Support: includes various links for support and guidance, as well as [Downloads] with links to downloadable artifacts.
+- [Change Log](change-log.html): list the changes made for each verson. 
 
 ### Dependencies
 At present, the VBPR IG is based on [FHIR R4]({{site.data.fhir.path}}).  In addition, this guide also relies on a number of parent implementation guides:

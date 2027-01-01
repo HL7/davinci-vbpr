@@ -1,12 +1,14 @@
 [IG Home]: index.html "Home Page"
 
-[Profiles and Extensions]: artifacts.html#structures-resource-profiles
+[Profiles]: profiles.html
+[Extensions]: extensions.html
+[Search Parameters]: search-parameters.html
 [Downloads]: downloads.html
 [Examples]: examples.html
 [Glossary]: glossary.html
 [Guidance]: guidance.html
-[Terminology]: artifacts.html#terminology-value-sets
-[Capability Statements]: artifacts.html#behavior-capability-statements
+[Terminology]: terminology.html
+[Capability Statements]: capabilities.html
 
 [Clinical Quality Information (CQI) Work Group]: http://www.hl7.org/Special/committees/cqi/overview.cfm
 [Da Vinci Project]: https://www.hl7.org/about/davinci/
@@ -39,4 +41,4 @@
 
 <!-- references -->
 [CQFM Composite Measure]: http://hl7.org/fhir/us/cqfmeasures/StructureDefinition/composite-measure-cqfm
-[Data Exchange for Quality Measure (DEQM) Summary MeasureReport]: http://hl7.org/fhir/us/davinci-deqm/StructureDefinition/summary-measurereport-deqm
+[Data Exchange for Quality Measure (DEQM) Summary MeasureReport]: http://hl7.org/fhir/uv/deqm/StructureDefinition/deqm-summarymeasurereport

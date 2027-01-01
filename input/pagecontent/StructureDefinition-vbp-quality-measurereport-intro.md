@@ -1,6 +1,6 @@
 {% assign id = {{include.id}} %}
 
-The Value-Based Performance (VBP) Quality MeasureReport derives from the [DEQM Susmmary MeasureReport](http://hl7.org/fhir/us/davinci-deqm/StructureDefinition/summary-measurereport-deqm).  
+The Value-Based Performance (VBP) Quality MeasureReport derives from the [DEQM Susmmary MeasureReport](http://hl7.org/fhir/uv/deqm/StructureDefinition/deqm-summarymeasurereport).  
 
 The [Formal Views](StructureDefinition-vbp-quality-measurereport.html#profile) below provides the formal summary, definitions, and terminology requirements.
 

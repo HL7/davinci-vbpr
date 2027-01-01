@@ -4,12 +4,14 @@ Usage: #example
 Description: "This is an example Value-Based Performance MeasureReport for the *VBP MeasureReport* profile., which includes utilizations and quality."
 
 * meta.profile = "http://hl7.org/fhir/us/davinci-vbpr/StructureDefinition/vbp-performance-measurereport"
-* meta.extension[0].url = "http://hl7.org/fhir/StructureDefinition/instance-name"
-* meta.extension[=].valueString = "VBP MeasureReport Example 102"
-* meta.extension[+].url = "http://hl7.org/fhir/StructureDefinition/instance-description"
-* meta.extension[=].valueMarkdown = "This is an example Value-Based Performance MeasureReport for the *VBP MeasureReport* profile., which includes utilization and quality."
+
 * extension[0].url = "http://hl7.org/fhir/StructureDefinition/measurereport-category"
 * extension[=].valueCodeableConcept = http://hl7.org/fhir/CodeSystem/measurereport-category#vbp
+
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-instance-name"
+* extension[=].valueString = "VBP Quality MeasureReport Example 102"
+* extension[+].url = "http://hl7.org/fhir/StructureDefinition/resource-instance-description"
+* extension[=].valueMarkdown = "This is an example Value-Based Performance MeasureReport for the *VBP MeasureReport* profile., which includes utilization and quality."
 
 * status = #complete
 * type = #summary

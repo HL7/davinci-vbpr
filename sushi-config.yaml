@@ -40,16 +40,16 @@ dependencies:
     reason: |
       Needed for systems supporting USCDI v3     
   hl7.fhir.uv.extensions.r4:  
-    version: 5.2.0   
+    version: 5.4.1   
     id: ext    
     reason: |
       Needed for the measurereport-category extension.  
-  hl7.fhir.us.davinci-deqm: 
-    version: 5.0.0 
-    uri: http://hl7.org/fhir/us/davinci-deqm/ImplementationGuide/hl7.fhir.us.davinci-deqm
-    id: deqm5
+  hl7.fhir.uv.deqm: 
+    version: 1.0.0 
+    uri: http://hl7.org/fhir/uv/deqm/ImplementationGuide/hl7.fhir.uv.deqm
+    id: deqm
     reason: |  
-      Needed the USCore 6.1.0 based DEQM Summary MeasureReport profile   
+      Needed the DEQM Summary MeasureReport profile   
   hl7.fhir.us.davinci-atr: 
     version: 2.1.0        
     uri: http://hl7.org/fhir/us/davinci-atr/ImplementationGuide/hl7.fhir.us.davinci-atr
@@ -57,17 +57,23 @@ dependencies:
     reason: |
       Neede the ATR Group profile 
   hl7.fhir.uv.crmi: 
-    version: 1.0.0
+    version: 2.0.0
     uri: http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi
     id: crmi
     reason: |  
       Needed the CRMI Shareable Measure profile
+ # hl7.fhir.uv.crmi: 
+  #  version: 2.0.0
+   # uri: http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi
+   # id: crmi
+   # reason: |  
+   #   Needed the CRMI Shareable Measure profile      
   us.nlm.vsac: 
-    version: 0.23.0     
+    version: 0.24.0     
     uri: http://fhir.org/packages/us.nlm.vsac/ImplementationGuide/us.nlm.vsac
     id: vsac
   hl7.terminology.r4:
-    version: 6.5.0
+    version: 7.3.0
     uri: http://terminology.hl7.org/ImplementationGuide/hl7.terminology
     id: tho
   # hl7.fhir.us.davinci-hrex: 
@@ -202,9 +208,7 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
     - input/examples
     - fsh-generated/resources
   path-pages:
-    - input/pagecontent
     - input/intro-notes
-    - fsh-generated/includes
   show-inherited-invariants: false
   version-comparison: 1.0.0
   special-url:
@@ -241,14 +245,14 @@ menu:
     Extensions: extensions.html
     Terminology: terminology.html 
     Search Parameters: search-parameters.html
-    Capability Statements: capabilities.html  
+    Capability Statements: artifacts.html
     Examples: examples.html
   Base Specs:
     FHIR R4 Spec: new-tab http://hl7.org/fhir/R4/
-    HRex 1.1.0: new-tab https://hl7.org/fhir/us/davinci-hrex/STU1.1/      
+    HRex 1.2.0: new-tab https://hl7.org/fhir/us/davinci-hrex/1.2.0     
     US Core 6.1.0: new-tab https://hl7.org/fhir/us/core/STU6.1/
-    Da Vinci DEQM 5.0.0: https://hl7.org/fhir/us/davinci-deqm/
-    CRMI 1.0.0: new-tab https://hl7.org/fhir/uv/crmi/  
+    DEQM 1.0.0 (Universal Realm): https://hl7.org/fhir/uv/deqm/en/index.html
+    CRMI 2.0.0: new-tab https://hl7.org/fhir/uv/crmi/  
   Support:
     Project Page: new-tab https://confluence.hl7.org/pages/viewpage.action?pageId=94643888
     Specification Dashboard: new-tab https://jira.hl7.org/secure/Dashboard.jspa?selectPageId=17323
